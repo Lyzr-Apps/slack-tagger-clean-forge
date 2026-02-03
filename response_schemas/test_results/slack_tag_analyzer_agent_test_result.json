@@ -1,0 +1,22 @@
+{
+  "agent_name": "Slack Tag Analyzer Agent",
+  "agent_id": "6981b74632554bdca2ee39de",
+  "test_message": "Fetch my recent tagged messages from Slack",
+  "expected_purpose": "Retrieves Slack messages where user is tagged, analyzes each message to extract action items, requester, channel, and context",
+  "timestamp": "2026-02-03T08:55:05.065669",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "tagged_messages": []
+    },
+    "metadata": {
+      "agent_name": "Slack Tag Analyzer Agent",
+      "timestamp": "2023-11-29T13:16:19Z",
+      "total_messages": 0,
+      "error_message": "description of error"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"tagged_messages\": []\n  },\n  \"metadata\": {\n    \"agent_name\": \"Slack Tag Analyzer Agent\",\n    \"timestamp\": \"2023-11-29T13:16:19Z\",\n    \"total_messages\": 0,\n    \"error_message\": \"description of error\"\n  }\n}"
+}

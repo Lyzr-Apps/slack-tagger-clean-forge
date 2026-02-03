@@ -1,0 +1,48 @@
+{
+  "agent_name": "Slack Tag Analyzer Agent",
+  "agent_id": "6981b74632554bdca2ee39de",
+  "agent_purpose": "Extract and structure all messages containing @tag mentions from Slack channels",
+  "description": "Analyzes Slack messages for @tag mentions and extracts action items in pure JSON format",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "tagged_messages": [
+        "any"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "total_messages": "number",
+      "error_message": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "tagged_messages": []
+    },
+    "metadata": {
+      "agent_name": "Slack Tag Analyzer Agent",
+      "timestamp": "2023-11-29T13:16:19Z",
+      "total_messages": 0,
+      "error_message": "description of error"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-03T08:55:05.066208",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "tagged_messages": []
+    },
+    "metadata": {
+      "agent_name": "Slack Tag Analyzer Agent",
+      "timestamp": "2023-11-29T13:16:19Z",
+      "total_messages": 0,
+      "error_message": "description of error"
+    }
+  },
+  "test_passed": true
+}

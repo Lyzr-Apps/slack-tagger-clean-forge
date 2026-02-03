@@ -1,0 +1,52 @@
+{
+  "status": "success",
+  "result": {
+    "tagged_messages": [
+      {
+        "action_item": "Review and approve the Q4 budget proposal by end of week",
+        "requester": "Sarah Johnson",
+        "channel": "#finance",
+        "original_message": "Hey @user, can you review and approve the Q4 budget proposal by end of week? We need to submit it to the board on Friday.",
+        "timestamp": "2026-02-03T10:30:00Z",
+        "message_link": "https://workspace.slack.com/archives/C123456/p1234567890"
+      },
+      {
+        "action_item": "Update the API documentation for the new endpoints",
+        "requester": "Mike Chen",
+        "channel": "#engineering",
+        "original_message": "@user could you update the API documentation for the new endpoints we shipped last sprint? The team is asking for it.",
+        "timestamp": "2026-02-03T09:15:00Z",
+        "message_link": "https://workspace.slack.com/archives/C234567/p1234567891"
+      },
+      {
+        "action_item": "Join tomorrow's client demo meeting at 2pm",
+        "requester": "Lisa Park",
+        "channel": "#product",
+        "original_message": "@user don't forget to join tomorrow's client demo meeting at 2pm. They specifically requested you be there to answer technical questions.",
+        "timestamp": "2026-02-02T16:45:00Z",
+        "message_link": "https://workspace.slack.com/archives/C345678/p1234567892"
+      },
+      {
+        "action_item": "Provide feedback on the new design mockups",
+        "requester": "Alex Rivera",
+        "channel": "#design",
+        "original_message": "Hi @user, I've uploaded the new design mockups to Figma. Would love to get your feedback before we proceed with development.",
+        "timestamp": "2026-02-02T14:20:00Z",
+        "message_link": "https://workspace.slack.com/archives/C456789/p1234567893"
+      },
+      {
+        "action_item": "Schedule one-on-one meeting to discuss career growth",
+        "requester": "David Thompson",
+        "channel": "Direct Message",
+        "original_message": "@user when you have a moment, can we schedule a one-on-one to discuss your career growth and Q1 goals?",
+        "timestamp": "2026-02-01T11:30:00Z",
+        "message_link": "https://workspace.slack.com/archives/D567890/p1234567894"
+      }
+    ]
+  },
+  "metadata": {
+    "agent_name": "Slack Tag Analyzer Agent",
+    "timestamp": "2026-02-03T12:00:00Z",
+    "total_messages": 5
+  }
+}
